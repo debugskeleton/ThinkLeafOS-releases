@@ -1,0 +1,31 @@
+# Example word problems for ThinkLeaf's Math app: level 1-10|question|right answer|wrong|wrong|wrong|how to work it out
+# The sums are made up on ThinkLeaf; these come up now and then. New ones come from the app's menu (Get new questions).
+1|Sam has 3 apples and gets 4 more. How many apples does Sam have now?|7|6|8|1|3 + 4 = 7
+1|There are 9 birds on a fence. 4 fly away. How many are left?|5|4|6|13|9 - 4 = 5
+2|A box holds 6 eggs. How many eggs are in 3 boxes?|18|9|12|24|3 * 6 = 18
+2|You have 20 coins and spend 7. How many coins are left?|13|27|12|14|20 - 7 = 13
+2|A spider has 8 legs. How many legs do 4 spiders have?|32|12|24|36|4 * 8 = 32
+3|A bus has 45 seats and 28 are taken. How many seats are free?|17|73|27|18|45 - 28 = 17
+3|Pencils cost 3 each. How much do 9 pencils cost?|27|12|24|30|9 * 3 = 27
+3|How many days are there in 6 weeks?|42|13|36|48|6 * 7 = 42 (7 days in a week)
+4|84 stickers are shared equally by 4 friends. How many does each get?|21|20|80|24|84 / 4 = 21
+4|A train goes 60 km each hour. How far does it go in 5 hours?|300|65|250|360|5 * 60 = 300
+4|A book has 128 pages and you have read 45. How many pages are left?|83|93|73|173|128 - 45 = 83
+5|A shirt costs 40 and is 25% off. How much do you save?|10|15|30|25|25% is a quarter: 40 / 4 = 10
+5|There are 24 students and 1/3 of them walk to school. How many walk?|8|6|12|3|A third of 24: 24 / 3 = 8
+5|A rectangle is 12 cm long and 5 cm wide. What is its area in square cm?|60|34|17|55|Area = length * width: 12 * 5 = 60
+6|A car uses 6 litres for every 100 km. How many litres does it use for 350 km?|21|18|24|56|350 km is 3.5 * 100 km: 3.5 * 6 = 21
+6|A recipe needs 3 eggs for 12 cookies. How many eggs for 36 cookies?|9|6|12|15|36 cookies is 3 * 12, so 3 * 3 = 9 eggs
+6|What is the perimeter in cm of a square with 13 cm sides?|52|26|169|39|A square has 4 equal sides: 4 * 13 = 52
+7|A price rises from 80 to 100. By what percent did it rise?|25|20|80|125|It rose by 20, and 20 / 80 = 0.25 = 25%
+7|What is the average of 4, 8, 10 and 18?|10|9|11|40|4 + 8 + 10 + 18 = 40, and 40 / 4 = 10
+7|A tank holds 240 litres and is 3/8 full. How many litres are in it?|90|80|30|150|240 / 8 = 30 for each eighth, * 3 = 90
+8|A phone costs 300 after a 25% discount. What was the price before?|400|375|325|225|300 is 75% of the old price, so 1% is 4 and 100% is 400
+8|Two trains 300 km apart drive toward each other at 70 and 80 km/h. After how many hours do they meet?|2|3|4|5|They close in at 70 + 80 = 150 km/h: 300 / 150 = 2
+8|A triangle has angles of 35 and 75 degrees. What is the third angle?|70|80|110|60|The angles of a triangle add up to 180: 180 - 35 - 75 = 70
+9|Three whole numbers in a row add up to 72. What is the smallest?|23|24|22|21|n + (n + 1) + (n + 2) = 72, so 3n + 3 = 72 and n = 23
+9|A price of 50 goes up 20%, then down 20%. What is the new price?|48|50|52|40|50 + 20% = 60, then 60 - 20% (12) = 48
+9|How many seconds are there in 3 hours?|10800|1080|180|7200|3 * 60 * 60 = 10800
+10|Twice a number plus 15 is 61. What is the number?|23|38|46|22|2n + 15 = 61, so 2n = 46 and n = 23
+10|What is the sum of the whole numbers from 1 to 50?|1275|1250|2550|1225|Pairs from each end add to 51: 25 pairs * 51 = 1275
+10|A 2 m by 3 m floor is covered with 20 cm square tiles. How many tiles are needed?|150|30|600|120|300 / 20 = 15 tiles across, 200 / 20 = 10 down: 15 * 10 = 150

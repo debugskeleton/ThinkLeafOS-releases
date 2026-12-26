@@ -1,0 +1,32 @@
+name: Bug report
+description: Something on ThinkLeaf OS doesn't work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ThinkLeaf OS version
+      description: Shown in the Updater app (for example 1.087)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: "1. Open ...\n2. Press ...\n3. ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Crash report
+      description: If ThinkLeaf restarted by itself, paste the newest entry of /logs/errors.txt from the microSD card
+      render: text
+  - type: markdown
+    attributes:
+      value: Please don't include Wi-Fi passwords or API keys.

@@ -1,0 +1,21 @@
+name: Feature request
+description: A new game, app or change you'd like in ThinkLeaf OS
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you'd like ThinkLeaf to do
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+      description: How you'd use it, or what it would make easier
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Brain games / Today, Pictures, Weather, AI chat, Clock, Audio, Files, Standby, Card apps, Web page, Something else]

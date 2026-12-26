@@ -1,0 +1,275 @@
+{
+ "os": "1.150",
+ "apps": [
+  {
+   "name": "AI chat",
+   "file": "aichat.app",
+   "version": "2.3",
+   "minos": "1.131",
+   "size": 26444,
+   "md5": "935eb2b91a479b0d4079ad6c1836d4b5",
+   "example": 0
+  },
+  {
+   "name": "Audio",
+   "file": "audio.app",
+   "version": "2.3",
+   "minos": "1.131",
+   "size": 15173,
+   "md5": "6d50aa7abcb4c66aa3679c2bd5588a14",
+   "example": 0
+  },
+  {
+   "name": "Books",
+   "file": "books.app",
+   "version": "1.6",
+   "minos": "1.131",
+   "size": 44696,
+   "md5": "c918729de2b2e3a22bd5fa6fc79fb698",
+   "example": 0
+  },
+  {
+   "name": "Bounce",
+   "file": "animation.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 1463,
+   "md5": "0e6be1501114463e9da75887d8addfc1",
+   "example": 1
+  },
+  {
+   "name": "Climate",
+   "file": "climate.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 3368,
+   "md5": "5fe4b0d39446df2587e07e6b44f20b76",
+   "example": 0
+  },
+  {
+   "name": "Comprehension",
+   "file": "comprehension.app",
+   "version": "2.4",
+   "minos": "1.116",
+   "size": 37582,
+   "md5": "23d44462221c4daae000265f0900c84f",
+   "example": 0
+  },
+  {
+   "name": "Eyes",
+   "file": "eyes.app",
+   "version": "1.2",
+   "minos": "",
+   "size": 2219,
+   "md5": "cc18f8494855daf8f1b3ed74be93f9c4",
+   "example": 0
+  },
+  {
+   "name": "Facts",
+   "file": "facts.app",
+   "version": "2.4",
+   "minos": "1.116",
+   "size": 34743,
+   "md5": "b3ff9f90cb444870c52be51558d67da7",
+   "example": 0
+  },
+  {
+   "name": "Fish tank",
+   "file": "fish.app",
+   "version": "1.8",
+   "minos": "1.131",
+   "size": 9733,
+   "md5": "11aa57001210b173d2ba13ffff53d949",
+   "example": 0
+  },
+  {
+   "name": "GPIO",
+   "file": "gpio.app",
+   "version": "1.2",
+   "minos": "1.131",
+   "size": 2910,
+   "md5": "532e1f08e96d98318b6f1af4fc86bc79",
+   "example": 0
+  },
+  {
+   "name": "Hello",
+   "file": "hello.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 758,
+   "md5": "a2a8e0615fa1cb8eb7a66a8a2d34ad51",
+   "example": 1
+  },
+  {
+   "name": "Info example",
+   "file": "info_page.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 1456,
+   "md5": "a3f022b60d8eac13d6109797d80ad7fe",
+   "example": 1
+  },
+  {
+   "name": "Jokes",
+   "file": "jokes.app",
+   "version": "1.6",
+   "minos": "1.115",
+   "size": 24931,
+   "md5": "8b9d5ddeaa5f6aa00017fac70b015be0",
+   "example": 0
+  },
+  {
+   "name": "List example",
+   "file": "list.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 1584,
+   "md5": "67214884f74b0334cc030ec95f63365b",
+   "example": 1
+  },
+  {
+   "name": "Marble maze",
+   "file": "marble.app",
+   "version": "1.7",
+   "minos": "1.131",
+   "size": 11897,
+   "md5": "c9e0456a20cf8404561e298718999328",
+   "example": 0
+  },
+  {
+   "name": "Math",
+   "file": "math.app",
+   "version": "2.4",
+   "minos": "1.116",
+   "size": 45465,
+   "md5": "d05dfa5acbad4d276b9511904e6f1029",
+   "example": 0
+  },
+  {
+   "name": "Maze example",
+   "file": "maze.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 2253,
+   "md5": "a39973466777b057d6afef35dd74b5a5",
+   "example": 1
+  },
+  {
+   "name": "Memory",
+   "file": "memory.app",
+   "version": "2.4",
+   "minos": "1.116",
+   "size": 32153,
+   "md5": "66851f6944e76b4445789df150664ef3",
+   "example": 0
+  },
+  {
+   "name": "Menu example",
+   "file": "options_menu.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 1136,
+   "md5": "209af8712b1bfd37f03538aa9292e155",
+   "example": 1
+  },
+  {
+   "name": "Motion",
+   "file": "motion.app",
+   "version": "1.1",
+   "minos": "",
+   "size": 3624,
+   "md5": "589cbd74562f8e9d8e7fd1dbb22109c8",
+   "example": 0
+  },
+  {
+   "name": "Pictures",
+   "file": "pictures.app",
+   "version": "2.2",
+   "minos": "1.131",
+   "size": 14538,
+   "md5": "e425ede2c7c4d2744c19400d5b927526",
+   "example": 0
+  },
+  {
+   "name": "Power",
+   "file": "power.app",
+   "version": "1.1",
+   "minos": "1.073",
+   "size": 6274,
+   "md5": "85b715fddc7ee134114a368553df9f0a",
+   "example": 0
+  },
+  {
+   "name": "Reasoning",
+   "file": "reasoning.app",
+   "version": "2.4",
+   "minos": "1.116",
+   "size": 51785,
+   "md5": "3bbfe996c1edb1150e2b2cabc33fb074",
+   "example": 0
+  },
+  {
+   "name": "RTC",
+   "file": "rtc.app",
+   "version": "1.1",
+   "minos": "1.073",
+   "size": 5091,
+   "md5": "af2f839f83d3c957f9adfceb5ac783e3",
+   "example": 0
+  },
+  {
+   "name": "Sheet example",
+   "file": "settings_sheet.app",
+   "version": "1.0",
+   "minos": "",
+   "size": 1233,
+   "md5": "943bdf99bf0d7095a898c31e39e0295f",
+   "example": 1
+  },
+  {
+   "name": "Stopwatch",
+   "file": "stopwatch.app",
+   "version": "1.5",
+   "minos": "",
+   "size": 4793,
+   "md5": "43a1e95b2299c6584b7f97c4cb1a1b5e",
+   "example": 0
+  },
+  {
+   "name": "Terminal",
+   "file": "terminal.app",
+   "version": "1.1",
+   "minos": "1.133",
+   "size": 29841,
+   "md5": "16cda43745a7c1a94689cc00c7e84264",
+   "example": 0
+  },
+  {
+   "name": "Vocabulary",
+   "file": "vocabulary.app",
+   "version": "2.5",
+   "minos": "1.131",
+   "size": 38753,
+   "md5": "27a860d4b803e4df57db9781f1afbfe2",
+   "example": 0
+  },
+  {
+   "name": "Weather",
+   "file": "weather.app",
+   "version": "2.3",
+   "minos": "1.131",
+   "size": 26113,
+   "md5": "442de71be34aa570ea09f9a2afc47132",
+   "example": 0
+  },
+  {
+   "name": "Web example",
+   "file": "web.app",
+   "version": "1.2",
+   "minos": "1.121",
+   "size": 4354,
+   "md5": "c7c54b57cd92c28135ad7b31fa7e962a",
+   "example": 1
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+ThinkLeaf OS firmware releases
+Copyright (c) 2026 The ThinkLeaf OS authors. All rights reserved.
+
+The firmware files in this repository are published only so that ThinkLeaf OS devices can download and install
+updates. No licence is granted to copy, modify, redistribute, sell, sublicense, decompile or otherwise reuse them,
+in whole or in part, except to install them on your own ThinkLeaf OS device. Being able to see or download these
+files does not grant any further right. The files are provided "as is", without warranty of any kind; the authors
+are not liable for any damage arising from their use.
+
+Third-party components
+The firmware contains the following components, which remain under their own licences; those licences apply to
+those parts and nothing above restricts the rights they grant:
+- Wasm3 (MIT), ArduinoJson by Benoit Blanchon (MIT), XPowersLib and SensorLib by Lewis He (MIT)
+- JPEGDEC and PNGdec by Larry Bank / bitbank2 (Apache License 2.0)
+- Adafruit GFX Library (BSD); its fonts derive from GNU FreeFont (GPL v3 with the font exception)
+- Arduino core for the ESP32 and Espressif's ESP-IDF, including FreeRTOS, lwIP and Mbed TLS (Apache License 2.0,
+  MIT and BSD-style licences)
+- TLS root certificates from certifi / Mozilla's CA list (MPL 2.0)
+- Word data: Princeton WordNet 3.0 (WordNet License), word levels from wordfreq (CC BY-SA 4.0), pronunciations
+  derived from the CMU Pronouncing Dictionary (BSD-style)
+The full licence texts are available from each project.
