@@ -1,0 +1,7 @@
+{
+ "version": "1.246",
+ "file": "ThinkLeafOS-1.246-update.bin",
+ "size": 2057136,
+ "md5": "26fd88d90e42dce767de5a31e7d25589",
+ "notes": "Experimental quick refresh is used only while the screen changes quickly (scrolling, games); screens that stay still, like standby's clock, use the standard quick refresh, which keeps them dark. A quick settle follows when the changes stop."
+}

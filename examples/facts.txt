@@ -1,0 +1,77 @@
+# Example facts for ThinkLeaf's Facts app: level 1-10|statement|true or false|why
+# Install from the web page's Apps section; new ones come from the app's menu (Get new questions).
+1|The Sun rises in the east|true|The Earth spins from west to east, so the Sun comes into view in the east each morning.
+1|A spider has six legs|false|Spiders have eight legs. Insects are the ones with six.
+1|Ice is frozen water|true|Water turns to ice when it cools below 0 degrees Celsius.
+1|Fish breathe air with lungs|false|Most fish breathe with gills, which take oxygen out of the water.
+1|A week has seven days|true|Monday to Sunday makes seven days.
+1|Bees make honey|true|Honey bees make honey from flower nectar and store it in their hive.
+1|Snakes have legs|false|Snakes have no legs; they move by bending their long bodies.
+2|There are 12 months in a year|true|January to December makes 12 months.
+2|Penguins live at the North Pole|false|Wild penguins live in the southern half of the world, mostly around Antarctica.
+2|A triangle has three sides|true|Tri means three: a triangle has three sides and three corners.
+2|The Moon makes its own light|false|Moonlight is sunlight bouncing off the Moon.
+2|The Earth goes around the Sun|true|The Earth goes once around the Sun every year.
+2|Whales are fish|false|Whales are mammals: they breathe air and feed their young on milk.
+2|Plants need light to grow|true|Plants use light to make their food from water and air (photosynthesis).
+2|Frogs are reptiles|false|Frogs are amphibians: they start life in water as tadpoles.
+3|Bats are mammals|true|Bats have fur and feed their young on milk; they are the only mammals that truly fly.
+3|Sound travels faster than light|false|Light is about a million times faster; that is why you see lightning before you hear thunder.
+3|The Pacific is the largest ocean|true|The Pacific covers about a third of the Earth, more than all the land put together.
+3|To a botanist, a tomato is a fruit|true|A fruit is the part of a plant that holds the seeds, and a tomato holds its seeds.
+3|Humans have four lungs|false|People have two lungs, one each side of the chest.
+3|Spiders are insects|false|Spiders are arachnids: eight legs and two body parts, not six legs and three.
+3|Jupiter is the largest planet in our solar system|true|Jupiter is so big that more than 1000 Earths would fit inside it.
+3|Antarctica is the coldest continent|true|Antarctica holds the record low of about -89 degrees Celsius.
+4|At sea level, water boils at 100 degrees Celsius|true|The Celsius scale was set so water boils at 100 at sea level (lower up a mountain).
+4|Venus is the closest planet to the Sun|false|Mercury is the closest; Venus is the second.
+4|An octopus has three hearts|true|Two hearts pump blood through the gills and one pumps it round the body.
+4|Mount Everest is in the Andes|false|Everest is in the Himalayas, between Nepal and China. The Andes are in South America.
+4|Gold is a liquid at room temperature|false|Gold is a solid metal; it melts at about 1064 degrees Celsius. Mercury is the liquid one.
+4|The Nile flows into the Mediterranean Sea|true|The Nile flows north through Egypt and empties into the Mediterranean.
+4|Penguins can fly|false|Penguins can't fly; their wings work as flippers for swimming.
+5|Diamonds are made of carbon|true|A diamond is carbon atoms in a very strong pattern, the same element as pencil graphite.
+5|The Great Wall of China can be seen with the naked eye from the Moon|false|The wall is long but narrow; from the Moon even whole countries look small.
+5|An adult human has 206 bones|true|Babies have about 300 bones; many join together as we grow, leaving 206.
+5|Lightning never strikes the same place twice|false|Lightning often hits the same spot; tall buildings are struck many times a year.
+5|The chemical symbol for gold is Au|true|Au comes from aurum, the Latin word for gold.
+5|Bats are blind|false|Bats can see; many also find their way by echoes (echolocation).
+5|Mount Kilimanjaro is in Africa|true|Kilimanjaro is in Tanzania; it is the highest mountain in Africa.
+5|Saturn is the only planet with rings|false|Jupiter, Uranus and Neptune have rings too; Saturn's are just the brightest.
+5|A group of lions is called a pride|true|Lions live in groups called prides.
+6|Sharks existed before trees did|true|Sharks appeared about 450 million years ago; the first trees about 385 million years ago.
+6|Light from the Sun takes about 8 minutes to reach Earth|true|The Sun is about 150 million km away and light covers about 300000 km a second.
+6|Australia is wider than the Moon|true|Australia is about 4000 km across; the Moon is about 3500 km wide.
+6|Mercury is the hottest planet|false|Venus is hotter: its thick air traps heat, even though Mercury is closer to the Sun.
+6|Tomatoes and potatoes belong to the same plant family|true|Both are in the nightshade family, with peppers and aubergines.
+6|Humans and dinosaurs lived at the same time|false|Big dinosaurs died out 66 million years ago; humans appeared about 300000 years ago.
+6|An ostrich's eye is bigger than its brain|true|Each ostrich eye is about 5 cm across, bigger than its brain.
+6|Most of the Earth's fresh water is frozen in ice and glaciers|true|About two thirds of fresh water is ice, mostly in Antarctica and Greenland.
+7|To a botanist, a banana is a berry|true|A berry grows from one flower with seeds inside its flesh, and a banana does.
+7|To a botanist, a strawberry is a berry|false|A strawberry's seeds are on the outside, so botanists don't count it as a berry.
+7|A day on Venus is longer than its year|true|Venus turns very slowly: one turn takes 243 Earth days, its trip round the Sun 225.
+7|Koalas are bears|false|Koalas are marsupials: they carry their young in a pouch, like kangaroos.
+7|Water expands when it freezes|true|Ice takes up more room than water, which is why ice floats and frozen pipes burst.
+7|The Earth is closest to the Sun in July|false|The Earth is closest in early January; seasons come from the tilt, not the distance.
+7|Peanuts are true nuts|false|Peanuts are legumes, like peas and beans; they grow in pods underground.
+8|Oxford University is older than the Aztec city of Tenochtitlan|true|Teaching at Oxford began around 1096; Tenochtitlan was founded in 1325.
+8|Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid|true|The pyramid was built about 2560 BC, Cleopatra lived about 30 BC: 2500 years apart, and the Moon landing was 2000 years after her.
+8|Wombats make cube-shaped droppings|true|A wombat's gut has stiff and stretchy parts that shape its droppings into cubes.
+8|There are more trees on Earth than stars in the Milky Way|true|About 3 trillion trees against 100 to 400 billion stars.
+8|The shortest war in history lasted less than an hour|true|The Anglo-Zanzibar War of 1896 lasted about 40 minutes.
+8|Polar bears have black skin under their fur|true|The black skin soaks up heat; the fur is see-through and only looks white.
+9|Honey from ancient Egyptian tombs can still be edible|true|Honey has little water and is acidic, so germs can't grow in it.
+9|Goldfish remember things for only three seconds|false|Goldfish can remember things for months and can be trained.
+9|The Eiffel Tower is a little taller in summer than in winter|true|Iron expands in the heat, so the tower grows up to about 15 cm in summer.
+9|Octopuses have blue blood|true|Their blood carries oxygen with copper (hemocyanin), which is blue; ours uses iron.
+9|Measured from base to peak, Mount Everest is the tallest mountain on Earth|false|Mauna Kea in Hawaii is taller from its base on the sea floor; Everest is highest above sea level.
+9|Sharks have bones|false|A shark's skeleton is cartilage, the bendy material in your ears and nose.
+9|The Great Pyramid was the tallest building in the world for over 3000 years|true|It was the tallest from about 2560 BC until Lincoln Cathedral passed it around 1311.
+10|There are more possible games of chess than atoms in the observable universe|true|There are about 10^120 possible games of chess and about 10^80 atoms.
+10|Napoleon was much shorter than most Frenchmen of his time|false|He was about 1.69 m, average for his time; French inches made him sound shorter.
+10|The Atlantic Ocean gets a little wider every year|true|The plates under it move apart by about 2.5 cm a year.
+10|Vikings wore horned helmets in battle|false|No Viking battle helmet with horns has been found; the idea came from 1800s costumes.
+10|Humans use only 10 percent of their brains|false|Brain scans show we use nearly all of the brain, just not every part at once.
+10|Koalas have fingerprints very like human ones|true|Koala fingerprints are so like ours that they are hard to tell apart.
+10|Russia has a larger surface area than Pluto|true|Russia covers about 17 million square km; Pluto's surface is about 16.7 million.
+10|Some turtles can take in oxygen through their rear ends|true|Some turtles take in oxygen through the cloaca, which helps them stay underwater for months.
